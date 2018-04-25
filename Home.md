@@ -1,0 +1,1 @@
+RaspySensorBoard is a sensor acquisition and battery monitoring board based on PIC18 series uC for RaspyUav project. 
